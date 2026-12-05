@@ -1,3 +1,5 @@
+# DISCLAMER: THIS CODE ONLY WORKS FOR MY INPUT, You can edit the functions to perform your 9 buttons if you want to use this solution! 
+# This is my first time coding with breadth first search so I know its probably fairly unoptimised
 def octal(n):
     a = oct(n)
     return int(a[2:])
