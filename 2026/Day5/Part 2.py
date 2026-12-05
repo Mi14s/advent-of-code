@@ -1,3 +1,5 @@
+# DISCLAMER: THIS CODE ONLY WORKS FOR MY INPUT, You can edit the functions to perform your 9 buttons if you want to use this solution! 
+
 from itertools import product
 
 def octal(n):
